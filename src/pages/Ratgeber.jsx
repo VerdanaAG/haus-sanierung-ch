@@ -45,9 +45,13 @@ export default function Ratgeber() {
               key={article.id}
               className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow"
             >
-              {/* Image Placeholder */}
-              <div className="h-48 bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center">
-                <span className="text-6xl">📝</span>
+              {/* Article Image */}
+              <div className="h-48 overflow-hidden">
+                <img 
+                  src={article.image || '/images/hero-background.jpg'}
+                  alt={article.title}
+                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
+                />
               </div>
 
               <div className="p-6">

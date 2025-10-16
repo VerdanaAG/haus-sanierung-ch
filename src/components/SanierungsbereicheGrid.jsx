@@ -33,18 +33,26 @@ export default function SanierungsbereicheGrid() {
               <Link
                 key={bereich.id}
                 to={bereich.link}
-                className="group bg-white rounded-xl p-6 shadow-md hover:shadow-xl transition-all duration-300 border border-gray-200 hover:border-primary"
+                className="group bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-gray-200 hover:border-primary"
               >
-                <div className="flex flex-col items-center text-center">
-                  <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary group-hover:scale-110 transition-all duration-300">
-                    <Icon className="h-8 w-8 text-primary group-hover:text-primary-foreground transition-colors" />
+                <div className="relative h-48 overflow-hidden">
+                  <img 
+                    src={`/images/${bereich.slug}.jpg`}
+                    alt={bereich.title}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                  <div className="absolute bottom-4 left-4 right-4">
+                    <h3 className="text-xl font-bold text-white mb-1">
+                      {bereich.title}
+                    </h3>
                   </div>
-                  <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
-                    {bereich.title}
-                  </h3>
-                  <p className="text-sm text-gray-600">
+                </div>
+                <div className="p-6">
+                  <p className="text-sm text-gray-600 mb-4">
                     {bereich.description}
                   </p>
+                  <span className="text-primary font-semibold group-hover:underline">Mehr erfahren →</span>
                 </div>
               </Link>
             );

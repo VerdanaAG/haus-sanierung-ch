@@ -36,8 +36,12 @@ export default function UeberUns() {
                 </p>
               </div>
             </div>
-            <div className="bg-gradient-to-br from-primary/20 to-accent/20 rounded-2xl h-96 flex items-center justify-center">
-              <span className="text-8xl">🏗️</span>
+            <div className="rounded-2xl h-96 overflow-hidden shadow-xl">
+              <img 
+                src="/images/team-verdana.jpg" 
+                alt="Verdana AG Team" 
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </div>

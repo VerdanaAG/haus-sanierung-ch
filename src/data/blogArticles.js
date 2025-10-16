@@ -1,103 +1,102 @@
 export const blogArticles = [
   {
-    id: 'haussanierung-planen',
+    slug: 'haussanierung-planen',
     title: 'Haussanierung planen: Der ultimative Leitfaden 2025',
-    excerpt: 'Haussanierung richtig planen: Kosten, Ablauf, Checkliste & Förderungen. Erfahren Sie, wie Sie Ihr Sanierungsprojekt erfolgreich umsetzen.',
+    excerpt: 'Von der ersten Idee bis zur erfolgreichen Umsetzung: So planen Sie Ihre Haussanierung richtig. Kosten, Ablauf, Förderungen und häufige Fehler.',
     category: 'Planung',
-    date: '2025-01-15',
     readTime: '12 min',
-    image: '/images/blog/haussanierung-planen.jpg',
-    slug: 'haussanierung-planen'
+    date: '2025-01-15',
+    image: '/images/blog-haussanierung-planen.jpg'
   },
   {
-    id: 'dachsanierung-kosten',
-    title: 'Dachsanierung: Kosten, Ablauf und Fördermöglichkeiten 2025',
-    excerpt: 'Was kostet eine Dachsanierung in der Schweiz? Alle Infos zu Ablauf, Förderungen und Photovoltaik-Integration.',
+    slug: 'dachsanierung-kosten',
+    title: 'Dachsanierung: Kosten, Ablauf und Fördermöglichkeiten',
+    excerpt: 'Was kostet eine Dachsanierung? Alle Kosten im Überblick, Schritt-für-Schritt-Ablauf und wie Sie bis zu 40% Förderung erhalten.',
     category: 'Dach',
-    date: '2025-01-12',
     readTime: '10 min',
-    image: '/images/blog/dachsanierung.jpg',
-    slug: 'dachsanierung-kosten'
+    date: '2025-01-12',
+    image: '/images/dachsanierung.jpg'
   },
   {
-    id: 'fassadensanierung',
-    title: 'Fassadensanierung: Kosten, Dämmsysteme und Förderung 2025',
-    excerpt: 'Fassadensanierung Schweiz: Kosten, WDVS-Systeme, Förderungen. Erfahren Sie, wie Sie mit Fassadendämmung bis zu 40% Heizkosten sparen.',
+    slug: 'fassadensanierung',
+    title: 'Fassadensanierung: Kosten, Dämmsysteme und Förderung',
+    excerpt: 'Fassade sanieren und Heizkosten senken. Vergleich der Dämmsysteme, Kosten und Förderungen für Ihre Fassadensanierung.',
     category: 'Fassade',
-    date: '2025-01-10',
     readTime: '11 min',
-    image: '/images/blog/fassadensanierung.jpg',
-    slug: 'fassadensanierung'
+    date: '2025-01-10',
+    image: '/images/fassadensanierung.jpg'
   },
   {
-    id: 'energetische-sanierung',
-    title: 'Energetische Sanierung: Heizkosten senken und Wohnkomfort steigern',
-    excerpt: 'Bis zu 60% Heizkosten sparen durch energetische Sanierung. Alle Infos zu Maßnahmen, Kosten und Förderungen.',
+    slug: 'energetische-sanierung',
+    title: 'Energetische Sanierung: Heizkosten senken und Wert steigern',
+    excerpt: 'Mit energetischer Sanierung bis zu 60% Heizkosten sparen. Maßnahmen, Kosten, Förderungen und Amortisation im Überblick.',
     category: 'Energie',
-    date: '2025-01-08',
     readTime: '9 min',
-    image: '/images/blog/energetische-sanierung.jpg',
-    slug: 'energetische-sanierung'
+    date: '2025-01-08',
+    image: '/images/blog-energetische-sanierung.jpg'
   },
   {
-    id: 'badsanierung',
+    slug: 'badsanierung',
     title: 'Badsanierung: Kosten, Planung und moderne Trends 2025',
-    excerpt: 'Was kostet ein neues Bad? Tipps zu Planung, barrierefreiem Design und Förderungen für Ihre Badsanierung.',
-    category: 'Bad',
-    date: '2025-01-05',
+    excerpt: 'Badezimmer sanieren: Was kostet es? Wie lange dauert es? Alle Kosten, Ablauf und aktuelle Trends für Ihre Badsanierung.',
+    category: 'Innenausbau',
     readTime: '8 min',
-    image: '/images/blog/badsanierung.jpg',
-    slug: 'badsanierung'
+    date: '2025-01-05',
+    image: '/images/badsanierung.jpg'
   },
   {
-    id: 'photovoltaik-sanierung',
+    slug: 'photovoltaik-sanierung',
     title: 'Photovoltaik bei Sanierung: Lohnt sich Solar auf dem Dach?',
     excerpt: 'Photovoltaik bei Haussanierung: Kosten, Förderung, Amortisation. Erfahren Sie, wann sich eine PV-Anlage lohnt.',
-    category: 'Solar',
-    date: '2025-01-03',
+    category: 'Energie',
     readTime: '7 min',
-    image: '/images/blog/photovoltaik.jpg',
-    slug: 'photovoltaik-sanierung'
+    date: '2025-01-03',
+    image: '/images/solartechnik.jpg'
   },
   {
-    id: 'heizungssanierung',
+    slug: 'heizungssanierung',
     title: 'Heizungssanierung: Weg von Öl und Gas',
     excerpt: 'Heizung modernisieren: Wärmepumpe, Pellets oder Fernwärme? Kosten, Förderungen und Vergleich der Systeme.',
     category: 'Heizung',
-    date: '2025-01-01',
     readTime: '8 min',
-    image: '/images/blog/heizung.jpg',
-    slug: 'heizungssanierung'
-  },
-  {
-    id: 'fenster-erneuern',
-    title: 'Fenster erneuern: Energiesparen durch neue Fenster',
-    excerpt: 'Was kosten neue Fenster? Vergleich 2-fach vs. 3-fach-Verglasung, Förderungen und fachgerechter Einbau.',
-    category: 'Fenster',
     date: '2024-12-28',
-    readTime: '6 min',
-    image: '/images/blog/fenster.jpg',
-    slug: 'fenster-erneuern'
+    image: '/images/heizungssanierung.jpg'
   },
   {
-    id: 'altbausanierung',
+    slug: 'fenster-erneuern',
+    title: 'Fenster erneuern: Energiesparen durch neue Fenster',
+    excerpt: 'Fenster erneuern Kosten: Was kosten neue Fenster? Vergleich 2-fach vs. 3-fach-Verglasung, Förderungen und Einbau.',
+    category: 'Fenster',
+    readTime: '6 min',
+    date: '2024-12-25',
+    image: '/images/fenster-tueren.jpg'
+  },
+  {
+    slug: 'altbausanierung',
     title: 'Altbausanierung: Charme erhalten, Energie sparen',
     excerpt: 'Altbau sanieren: Besonderheiten bei Altbausanierung, Denkmalschutz, Kosten und Förderungen.',
     category: 'Altbau',
-    date: '2024-12-25',
     readTime: '7 min',
-    image: '/images/blog/altbau.jpg',
-    slug: 'altbausanierung'
+    date: '2024-12-22',
+    image: '/images/projekt-altbau.jpg'
   },
   {
-    id: 'sanierungsfoerderung',
+    slug: 'sanierungsfoerderung-schweiz',
     title: 'Sanierungsförderung Schweiz: Diese Zuschüsse gibt es 2025',
-    excerpt: 'Alle Förderprogramme, Zuschüsse und Steuervorteile für Haussanierung in der Schweiz im Überblick.',
+    excerpt: 'Sanierungsförderung Schweiz 2025: Alle Förderprogramme, Zuschüsse und Steuervorteile für Haussanierung.',
     category: 'Förderung',
-    date: '2024-12-22',
     readTime: '9 min',
-    image: '/images/blog/foerderung.jpg',
-    slug: 'sanierungsfoerderung'
+    date: '2024-12-20',
+    image: '/images/blog-haussanierung-planen.jpg'
+  },
+  {
+    slug: 'sanierung-oder-neubau',
+    title: 'Sanierung oder Neubau: Was lohnt sich?',
+    excerpt: 'Sanierung oder Neubau? Kostenvergleich, Vor- und Nachteile, Entscheidungshilfe für Hausbesitzer.',
+    category: 'Planung',
+    readTime: '8 min',
+    date: '2024-12-18',
+    image: '/images/projekt-komplettsanierung.jpg'
   }
 ];
 

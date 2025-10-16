@@ -1,5 +1,6 @@
 import Hero from '../components/Hero';
 import SanierungsbereicheGrid from '../components/SanierungsbereicheGrid';
+import ProjectShowcase from '../components/ProjectShowcase';
 import WarumVerdana from '../components/WarumVerdana';
 import Prozess from '../components/Prozess';
 import Testimonials from '../components/Testimonials';
@@ -10,6 +11,7 @@ export default function Home() {
     <div className="min-h-screen">
       <Hero />
       <SanierungsbereicheGrid />
+      <ProjectShowcase />
       <WarumVerdana />
       <Prozess />
       <Testimonials />

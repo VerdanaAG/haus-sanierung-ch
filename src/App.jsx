@@ -5,6 +5,9 @@ import Home from './pages/Home';
 import Ratgeber from './pages/Ratgeber';
 import UeberUns from './pages/UeberUns';
 import Kontakt from './pages/Kontakt';
+import BlogArtikel from './pages/BlogArtikel';
+import Sanierungsbereiche from './pages/Sanierungsbereiche';
+import SanierungDetail from './pages/SanierungDetail';
 import './App.css';
 
 function App() {
@@ -16,10 +19,12 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             {/* Additional routes will be added later */}
-            <Route path="/sanierung" element={<div className="py-20 text-center"><h1 className="text-4xl font-bold">Sanierungsbereiche</h1><p className="mt-4 text-gray-600">Seite in Entwicklung...</p></div>} />
+            <Route path="/sanierung" element={<Sanierungsbereiche />} />
+            <Route path="/sanierung/:slug" element={<SanierungDetail />} />
             <Route path="/ratgeber" element={<Ratgeber />} />
             <Route path="/ueber-uns" element={<UeberUns />} />
             <Route path="/kontakt" element={<Kontakt />} />
+            <Route path="/ratgeber/:slug" element={<BlogArtikel />} />
           </Routes>
         </main>
         <Footer />

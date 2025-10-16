@@ -11,14 +11,27 @@ export default function Kontakt() {
   });
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    console.log('Form submitted:', formData);
-    setSubmitted(true);
-    setTimeout(() => {
-      setSubmitted(false);
-      setFormData({ name: '', email: '', phone: '', sanierungsart: '', message: '' });
-    }, 5000);
+    
+    try {
+      const response = await fetch('https://formspree.io/f/xwprakga', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(formData)
+      });
+      
+      if (response.ok) {
+        setSubmitted(true);
+        setFormData({ name: '', email: '', phone: '', sanierungsart: '', message: '' });
+        setTimeout(() => setSubmitted(false), 5000);
+      }
+    } catch (error) {
+      console.error('Error submitting form:', error);
+      alert('Es gab einen Fehler beim Senden. Bitte versuchen Sie es erneut.');
+    }
   };
 
   const handleChange = (e) => {
